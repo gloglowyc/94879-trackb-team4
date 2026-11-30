@@ -1,0 +1,3 @@
+{"model_path":"/app/models/artifacts/model.pkl","ready":true,"smoke_score":0.30661836037157036}
+
+HTTP 200

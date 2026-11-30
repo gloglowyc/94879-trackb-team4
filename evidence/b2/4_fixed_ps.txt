@@ -1,0 +1,2 @@
+NAME      IMAGE           COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+scorer    docker-scorer   "python scoring/scor…"   scorer    33 seconds ago   Up 30 seconds (healthy)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
