@@ -5,3 +5,4 @@ data/processed/
 models/artifacts/
 reports/
 .DS_Store
+Claude outputs/

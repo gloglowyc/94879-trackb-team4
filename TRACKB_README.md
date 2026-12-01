@@ -23,7 +23,9 @@ This repository is the course-supplied Track B starter kit plus our changes for 
 | `scripts/b1_lag_sampler.py` | B1: samples `kafka-consumer-groups --describe` (CURRENT-OFFSET, LOG-END-OFFSET, LAG) every ~2 s |
 | `scripts/b1_seed_history.py` | B1: seeds `features.parquet` with N rows of earlier history, placed strictly before the workload |
 | `scripts/b1_plot.py` | B1: lag-over-time and flush-cost plots plus `summary.txt` |
+| `scripts/b1_predict.py` | B1: predicts lag growth from flush timing (266 msg/s) and compares it with the measured slope (274 msg/s) |
 | `scripts/b3_compare.py` | B3: explicit column-by-column reference vs. current comparison |
+| `scripts/b3_score_impact.py` | B3: scores reference and current files with the deployed model (3 of 653 spike alerts lost; dividing spread by 4 restores every score) |
 | `.gitignore` | Excludes `.env`, generated data and model artifacts |
 
 ## Reproduce
@@ -41,6 +43,7 @@ bash scripts/b1_run.sh before_hist1m   rewrite 500 1000000
 bash scripts/b1_run.sh diag_off_hist1m off     500 1000000
 bash scripts/b1_run.sh after_hist1m    parts   500 1000000
 python scripts/b1_plot.py evidence/b1/before_hist1m evidence/b1/diag_off_hist1m evidence/b1/after_hist1m
+python scripts/b1_predict.py evidence/b1/before_hist1m
 ```
 
 Calibration runs from an empty file: `bash scripts/b1_run.sh before rewrite 500` and `bash scripts/b1_run.sh before_r2000 rewrite 2000`.
@@ -64,6 +67,7 @@ curl -s -w ' HTTP %{http_code}\n' localhost:8000/ready              # 200
 ```bash
 python monitoring/drift_report.py --reference data/challenges/b3_reference_features.csv --current data/challenges/b3_current_features.csv
 python scripts/b3_compare.py data/challenges/b3_reference_features.csv data/challenges/b3_current_features.csv
+python scripts/b3_score_impact.py
 ```
 
 ## Evidence
@@ -71,9 +75,9 @@ python scripts/b3_compare.py data/challenges/b3_reference_features.csv data/chal
 | Folder | Contents |
 | --- | --- |
 | `evidence/b1/<run>/` | `run_info.txt` (rate, history, git hash, machine), `lag.csv` and `lag_raw.txt` (every `kafka-consumer-groups` output), `featurizer_metrics.csv` (per-flush timing), logs |
-| `evidence/b1/` | `summary.txt`, `lag_over_time.png`, `flush_cost.png` |
+| `evidence/b1/` | `summary.txt`, `lag_over_time.png`, `flush_cost.png`, `prediction_check.txt` |
 | `evidence/b2/` | `0_baseline_*`, `1_broken_*` (ps, health, score, logs, env, mount listing), `2_after_restart_score.txt`, `3_hardened_broken_*`, `4_fixed_*` |
-| `evidence/b3/` | `drift_report.html`, `1_drift_report_stdout.txt`, `2_column_compare.txt` |
+| `evidence/b3/` | `drift_report.html`, `1_drift_report_stdout.txt`, `2_column_compare.txt`, `3_score_impact.txt` |
 
 ## Notes and limitations
 
