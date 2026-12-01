@@ -1,0 +1,70 @@
+"""B1: compare runs. Usage: python scripts/b1_plot.py evidence/b1/before evidence/b1/after [more run dirs]
+Writes evidence/b1/lag_over_time.png, evidence/b1/flush_cost.png, evidence/b1/summary.txt"""
+import os
+import sys
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import pandas as pd
+
+
+def info(run):
+    d = {}
+    for line in open(os.path.join(run, "run_info.txt")):
+        if "=" in line:
+            k, v = line.strip().split("=", 1)
+            d[k] = v
+    return d
+
+
+runs = sys.argv[1:]
+fig1, ax1 = plt.subplots(figsize=(9, 4.5))
+fig2, ax2 = plt.subplots(figsize=(9, 4.5))
+lines = []
+for run in runs:
+    name = os.path.basename(run.rstrip("/"))
+    meta = info(run)
+    t0, t_end = float(meta["replay_start"]), float(meta["replay_end"])
+    lag = pd.read_csv(os.path.join(run, "lag.csv")).dropna(subset=["lag"])
+    lag["t"] = lag.unix_time - t0
+    ax1.plot(lag.t, lag.lag, marker=".", label=f"{name} ({meta['parquet_mode']})")
+    ax1.axvline(t_end - t0, ls=":", lw=1, color=ax1.lines[-1].get_color())
+
+    m = pd.read_csv(os.path.join(run, "featurizer_metrics.csv"))
+    if m.flush_ms.sum() > 0:
+        ax2.plot(m.rows_persisted, m.flush_ms, ".", ms=3, label=f"{name} ({meta['parquet_mode']})")
+
+    during = lag[lag.t <= t_end - t0]
+    drained = lag[(lag.t > t_end - t0) & (lag.lag == 0)]
+    drain_s = (drained.t.iloc[0] - (t_end - t0)) if len(drained) else float("nan")
+    total_s = (lag.t.iloc[-1]) if len(lag) else float("nan")
+    rows = m.feature_rows.iloc[-1] if len(m) else 0
+    proc_s = m.interval_ms.sum() / 1000
+    lines += [
+        f"== {name}  (parquet_mode={meta['parquet_mode']}, rate={meta['rate']}, {meta['workload']})",
+        f"   replay duration (arrival)            : {t_end - t0:8.1f} s  -> arrival {int(meta['workload'].split('(')[1].split()[0])/(t_end - t0):.0f} raw msg/s",
+        f"   peak LAG                             : {int(lag.lag.max()):8d} msgs",
+        f"   LAG at end of replay (last sample)   : {int(during.lag.iloc[-1]) if len(during) else -1:8d} msgs",
+        f"   time to drain after replay ended     : {drain_s:8.1f} s",
+        f"   total time until LAG=0               : {total_s:8.1f} s",
+        f"   feature rows produced                : {rows:8d}",
+        f"   featurizer: flush total {m.flush_ms.sum()/1000:.1f}s | compute {m.compute_ms.sum()/1000:.1f}s | produce {m.produce_ms.sum()/1000:.1f}s | poll {m.poll_ms.sum()/1000:.1f}s",
+        f"   flush share of featurizer wall time  : {100*m.flush_ms.sum()/max(m.interval_ms.sum(),1):8.1f} %",
+        f"   flush ms first 10 / last 10 flushes  : {m.flush_ms.head(10).mean():.1f} / {m.flush_ms.tail(10).mean():.1f}",
+        f"   featurizer CPU% (median of samples)  : {pd.to_numeric(lag.featurizer_cpu_pct, errors='coerce').median()}",
+        "",
+    ]
+
+ax1.set_xlabel("seconds since replay start (dotted line = replay finished)")
+ax1.set_ylabel("featurizer_group LAG (messages)")
+ax1.set_title("B1: consumer lag over time, same workload and arrival rate")
+ax1.legend(); ax1.grid(alpha=.3)
+fig1.tight_layout(); fig1.savefig("evidence/b1/lag_over_time.png", dpi=150)
+ax2.set_xlabel("rows already persisted"); ax2.set_ylabel("flush time (ms)")
+ax2.set_title("B1: cost of each Parquet flush vs. data already written")
+ax2.legend(); ax2.grid(alpha=.3)
+fig2.tight_layout(); fig2.savefig("evidence/b1/flush_cost.png", dpi=150)
+open("evidence/b1/summary.txt", "w").write("\n".join(lines))
+print("\n".join(lines))
+print("saved evidence/b1/lag_over_time.png, evidence/b1/flush_cost.png, evidence/b1/summary.txt")
