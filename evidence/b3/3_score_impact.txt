@@ -1,0 +1,5 @@
+model coefficients: {'midprice_returns': 0.203, 'spread_normalized': -0.953, 'order_book_imbalance': -0.784, 'trade_intensity': -0.538}
+spike rate: reference 0.175, current 0.170
+decisions changed: 3 of 653 (alerts lost 3, new alerts 0)
+score change: max 0.4486, median 3.54e-03
+after dividing spread by 4: max difference 1.52e-14, decisions changed 0
