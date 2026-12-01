@@ -1,0 +1,4 @@
+[drift_report] reference rows=653, current rows=653
+[drift_report] reference=data/challenges/b3_reference_features.csv
+[drift_report] current=data/challenges/b3_current_features.csv
+[drift_report] saved report to reports/drift_report.html
