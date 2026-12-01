@@ -25,15 +25,17 @@ lines = []
 for run in runs:
     name = os.path.basename(run.rstrip("/"))
     meta = info(run)
+    hist = int(meta.get("history_rows", "0"))
+    tag = f"{meta['parquet_mode']}, rate {meta['rate']}, history {hist:,} rows"
     t0, t_end = float(meta["replay_start"]), float(meta["replay_end"])
     lag = pd.read_csv(os.path.join(run, "lag.csv")).dropna(subset=["lag"])
     lag["t"] = lag.unix_time - t0
-    ax1.plot(lag.t, lag.lag, marker=".", label=f"{name} ({meta['parquet_mode']})")
+    ax1.plot(lag.t, lag.lag, marker=".", label=f"{name} ({tag})")
     ax1.axvline(t_end - t0, ls=":", lw=1, color=ax1.lines[-1].get_color())
 
     m = pd.read_csv(os.path.join(run, "featurizer_metrics.csv"))
     if m.flush_ms.sum() > 0:
-        ax2.plot(m.rows_persisted, m.flush_ms, ".", ms=3, label=f"{name} ({meta['parquet_mode']})")
+        ax2.plot(m.rows_persisted, m.flush_ms, ".", ms=3, label=f"{name} ({tag})")
 
     during = lag[lag.t <= t_end - t0]
     drained = lag[(lag.t > t_end - t0) & (lag.lag == 0)]
@@ -42,7 +44,7 @@ for run in runs:
     rows = m.feature_rows.iloc[-1] if len(m) else 0
     proc_s = m.interval_ms.sum() / 1000
     lines += [
-        f"== {name}  (parquet_mode={meta['parquet_mode']}, rate={meta['rate']}, {meta['workload']})",
+        f"== {name}  ({tag}; {meta['workload']})",
         f"   replay duration (arrival)            : {t_end - t0:8.1f} s  -> arrival {int(meta['workload'].split('(')[1].split()[0])/(t_end - t0):.0f} raw msg/s",
         f"   peak LAG                             : {int(lag.lag.max()):8d} msgs",
         f"   LAG at end of replay (last sample)   : {int(during.lag.iloc[-1]) if len(during) else -1:8d} msgs",
@@ -61,7 +63,7 @@ ax1.set_ylabel("featurizer_group LAG (messages)")
 ax1.set_title("B1: consumer lag over time, same workload and arrival rate")
 ax1.legend(); ax1.grid(alpha=.3)
 fig1.tight_layout(); fig1.savefig("evidence/b1/lag_over_time.png", dpi=150)
-ax2.set_xlabel("rows already persisted"); ax2.set_ylabel("flush time (ms)")
+ax2.set_xscale("symlog", linthresh=1000); ax2.set_xlabel("rows already in the Parquet file (log scale)"); ax2.set_ylabel("flush time (ms)")
 ax2.set_title("B1: cost of each Parquet flush vs. data already written")
 ax2.legend(); ax2.grid(alpha=.3)
 fig2.tight_layout(); fig2.savefig("evidence/b1/flush_cost.png", dpi=150)

@@ -1,0 +1,7 @@
+[sampler] t+   0.0s  (group/offsets not available yet)
+[sampler] t+   3.1s  (group/offsets not available yet)
+[sampler] t+   6.2s  CURRENT=  8919  LOG-END= 10617  LAG=  1698  cpu=41.5%
+[sampler] t+   9.4s  CURRENT=  8919  LOG-END= 15535  LAG=  6616  cpu=11.6%
+[sampler] t+  12.5s  CURRENT= 15640  LOG-END= 15640  LAG=     0  cpu=0.0%
+[sampler] t+  15.7s  CURRENT= 15640  LOG-END= 15640  LAG=     0  cpu=0.0%
+[sampler] workload fully arrived and drained (LAG=0 twice). done.
