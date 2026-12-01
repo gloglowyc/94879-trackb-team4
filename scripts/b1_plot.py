@@ -22,6 +22,7 @@ runs = sys.argv[1:]
 fig1, ax1 = plt.subplots(figsize=(9, 4.5))
 fig2, ax2 = plt.subplots(figsize=(9, 4.5))
 lines = []
+bars = []
 for run in runs:
     name = os.path.basename(run.rstrip("/"))
     meta = info(run)
@@ -35,7 +36,9 @@ for run in runs:
 
     m = pd.read_csv(os.path.join(run, "featurizer_metrics.csv"))
     if m.flush_ms.sum() > 0:
-        ax2.plot(m.rows_persisted, m.flush_ms, ".", ms=3, label=f"{name} ({tag})")
+        steady = m.flush_ms.iloc[5:]  # skip first 5 flushes (cold start: library import, file cache)
+        bars.append((f"{name}\n{meta['parquet_mode']}, history {hist:,}", steady.median(),
+                     steady.quantile(0.9), 25 / (steady.median() / 1000)))
 
     during = lag[lag.t <= t_end - t0]
     drained = lag[(lag.t > t_end - t0) & (lag.lag == 0)]

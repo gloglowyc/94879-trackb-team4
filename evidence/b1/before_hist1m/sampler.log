@@ -1,0 +1,41 @@
+[sampler] t+   0.0s  (group/offsets not available yet)
+[sampler] t+   3.2s  (group/offsets not available yet)
+[sampler] t+   6.3s  CURRENT=   627  LOG-END=  2808  LAG=  2181  cpu=97.7%
+[sampler] t+   9.5s  CURRENT=   627  LOG-END=  4093  LAG=  3466  cpu=105.2%
+[sampler] t+  12.7s  CURRENT=  1285  LOG-END=  5400  LAG=  4115  cpu=105.8%
+[sampler] t+  15.9s  CURRENT=  1944  LOG-END=  6660  LAG=  4716  cpu=106.2%
+[sampler] t+  19.1s  CURRENT=  1944  LOG-END=  7914  LAG=  5970  cpu=91.7%
+[sampler] t+  22.2s  CURRENT=  2604  LOG-END=  9194  LAG=  6590  cpu=98.2%
+[sampler] t+  25.3s  CURRENT=  3295  LOG-END= 10473  LAG=  7178  cpu=100.1%
+[sampler] t+  28.5s  CURRENT=  3295  LOG-END= 11731  LAG=  8436  cpu=97.9%
+[sampler] t+  31.6s  CURRENT=  3952  LOG-END= 12997  LAG=  9045  cpu=103.6%
+[sampler] t+  34.7s  CURRENT=  3952  LOG-END= 14299  LAG= 10347  cpu=98.5%
+[sampler] t+  37.9s  CURRENT=  4608  LOG-END= 15555  LAG= 10947  cpu=97.5%
+[sampler] t+  41.0s  CURRENT=  5299  LOG-END= 15640  LAG= 10341  cpu=98.6%
+[sampler] t+  44.2s  CURRENT=  5299  LOG-END= 15640  LAG= 10341  cpu=104.4%
+[sampler] t+  47.3s  CURRENT=  5986  LOG-END= 15640  LAG=  9654  cpu=100.7%
+[sampler] t+  50.4s  CURRENT=  6644  LOG-END= 15640  LAG=  8996  cpu=106.9%
+[sampler] t+  53.6s  CURRENT=  6644  LOG-END= 15640  LAG=  8996  cpu=107.3%
+[sampler] t+  56.8s  CURRENT=  7333  LOG-END= 15640  LAG=  8307  cpu=106.4%
+[sampler] t+  60.0s  CURRENT=  7333  LOG-END= 15640  LAG=  8307  cpu=103.4%
+[sampler] t+  63.1s  CURRENT=  8025  LOG-END= 15640  LAG=  7615  cpu=99.8%
+[sampler] t+  66.3s  CURRENT=  8714  LOG-END= 15640  LAG=  6926  cpu=92.1%
+[sampler] t+  69.4s  CURRENT=  8714  LOG-END= 15640  LAG=  6926  cpu=103.2%
+[sampler] t+  72.6s  CURRENT=  9371  LOG-END= 15640  LAG=  6269  cpu=95.3%
+[sampler] t+  75.8s  CURRENT= 10028  LOG-END= 15640  LAG=  5612  cpu=105.7%
+[sampler] t+  79.1s  CURRENT= 10028  LOG-END= 15640  LAG=  5612  cpu=95.6%
+[sampler] t+  82.4s  CURRENT= 10655  LOG-END= 15640  LAG=  4985  cpu=98.4%
+[sampler] t+  85.5s  CURRENT= 11284  LOG-END= 15640  LAG=  4356  cpu=95.7%
+[sampler] t+  88.9s  CURRENT= 11284  LOG-END= 15640  LAG=  4356  cpu=96.7%
+[sampler] t+  92.0s  CURRENT= 11946  LOG-END= 15640  LAG=  3694  cpu=104.5%
+[sampler] t+  95.2s  CURRENT= 12606  LOG-END= 15640  LAG=  3034  cpu=95.2%
+[sampler] t+  98.5s  CURRENT= 12606  LOG-END= 15640  LAG=  3034  cpu=96.9%
+[sampler] t+ 101.6s  CURRENT= 13261  LOG-END= 15640  LAG=  2379  cpu=105.8%
+[sampler] t+ 104.8s  CURRENT= 13261  LOG-END= 15640  LAG=  2379  cpu=89.4%
+[sampler] t+ 107.9s  CURRENT= 13920  LOG-END= 15640  LAG=  1720  cpu=98.8%
+[sampler] t+ 111.1s  CURRENT= 14608  LOG-END= 15640  LAG=  1032  cpu=96.3%
+[sampler] t+ 114.2s  CURRENT= 14608  LOG-END= 15640  LAG=  1032  cpu=99.4%
+[sampler] t+ 117.3s  CURRENT= 15266  LOG-END= 15640  LAG=   374  cpu=103.6%
+[sampler] t+ 120.5s  CURRENT= 15640  LOG-END= 15640  LAG=     0  cpu=0.0%
+[sampler] t+ 123.7s  CURRENT= 15640  LOG-END= 15640  LAG=     0  cpu=0.0%
+[sampler] workload fully arrived and drained (LAG=0 twice). done.

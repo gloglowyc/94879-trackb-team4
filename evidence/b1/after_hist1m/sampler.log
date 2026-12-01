@@ -1,0 +1,16 @@
+[sampler] t+   0.0s  (group/offsets not available yet)
+[sampler] t+   3.1s  (group/offsets not available yet)
+[sampler] t+   6.2s  CURRENT=  2170  LOG-END=  2726  LAG=   556  cpu=10.8%
+[sampler] t+   9.4s  CURRENT=  2170  LOG-END=  3990  LAG=  1820  cpu=11.5%
+[sampler] t+  12.5s  CURRENT=  4193  LOG-END=  5272  LAG=  1079  cpu=9.0%
+[sampler] t+  15.6s  CURRENT=  6225  LOG-END=  6518  LAG=   293  cpu=9.8%
+[sampler] t+  18.7s  CURRENT=  6225  LOG-END=  7773  LAG=  1548  cpu=9.2%
+[sampler] t+  21.8s  CURRENT=  8259  LOG-END=  9025  LAG=   766  cpu=9.6%
+[sampler] t+  24.9s  CURRENT=  8259  LOG-END= 10289  LAG=  2030  cpu=10.9%
+[sampler] t+  28.0s  CURRENT= 10289  LOG-END= 11564  LAG=  1275  cpu=9.8%
+[sampler] t+  31.1s  CURRENT= 12330  LOG-END= 12840  LAG=   510  cpu=11.2%
+[sampler] t+  34.3s  CURRENT= 12330  LOG-END= 14127  LAG=  1797  cpu=8.0%
+[sampler] t+  37.4s  CURRENT= 14373  LOG-END= 15397  LAG=  1024  cpu=10.4%
+[sampler] t+  40.5s  CURRENT= 15640  LOG-END= 15640  LAG=     0  cpu=0.0%
+[sampler] t+  43.7s  CURRENT= 15640  LOG-END= 15640  LAG=     0  cpu=0.0%
+[sampler] workload fully arrived and drained (LAG=0 twice). done.
