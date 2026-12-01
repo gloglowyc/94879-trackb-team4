@@ -1,0 +1,23 @@
+reference: data/challenges/b3_reference_features.csv  rows=653  2025-11-12T17:07:45.152707374Z -> 2025-11-12T17:12:53.565603505Z
+current:   data/challenges/b3_current_features.csv  rows=653  2025-11-12T17:07:45.152707374Z -> 2025-11-12T17:12:53.565603505Z
+columns: ['timestamp', 'price', 'midprice', 'midprice_returns', 'spread_normalized', 'order_book_imbalance', 'trade_intensity']
+label/outcome column present in current? False
+
+feature                   ref_mean    cur_mean     ref_std     cur_std  KS_stat      KS_p identical
+midprice_returns        -1.048e-06  -1.048e-06   4.728e-05   4.728e-05    0.000         1      True
+spread_normalized        1.036e-06   4.146e-06   6.078e-06   2.431e-05    0.956         0     False
+order_book_imbalance       -0.2905     -0.2905      0.7673      0.7673    0.000         1      True
+trade_intensity              206.8       206.8       112.4       112.4    0.000         1      True
+
+Other columns identical row-by-row?
+  timestamp: True
+  price: True
+  midprice: True
+
+spread_normalized current/reference ratio (rows where ref != 0):
+  n=653  min=4.000000  median=4.000000  max=4.000000  std=2.10e-13
+  rows where ref == 0: 0, current also 0 there: True
+
+Implied absolute spread (USD) = spread_normalized * midprice:
+  reference: median=0.0100  p95=0.0200  max=7.6200
+  current  : median=0.0400  p95=0.0800  max=30.4800
