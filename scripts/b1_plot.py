@@ -66,9 +66,17 @@ ax1.set_ylabel("featurizer_group LAG (messages)")
 ax1.set_title("B1: consumer lag over time, same workload and arrival rate")
 ax1.legend(); ax1.grid(alpha=.3)
 fig1.tight_layout(); fig1.savefig("evidence/b1/lag_over_time.png", dpi=150)
-ax2.set_xscale("symlog", linthresh=1000); ax2.set_xlabel("rows already in the Parquet file (log scale)"); ax2.set_ylabel("flush time (ms)")
-ax2.set_title("B1: cost of each Parquet flush vs. data already written")
-ax2.legend(); ax2.grid(alpha=.3)
+labels = [b[0] for b in bars]
+med = [b[1] for b in bars]
+p90 = [b[2] - b[1] for b in bars]
+rects = ax2.bar(range(len(bars)), med, yerr=[[0] * len(bars), p90], capsize=4, color="#4c72b0")
+for r, b in zip(rects, bars):
+    ax2.annotate(f"{b[1]:.1f} ms\n(max ~{b[3]:,.0f} rows/s)", (r.get_x() + r.get_width() / 2, r.get_height()),
+                 xytext=(0, 14), textcoords="offset points", ha="center", fontsize=8)
+ax2.set_xticks(range(len(bars))); ax2.set_xticklabels(labels, fontsize=8)
+ax2.set_ylabel("median time per 25-row flush (ms), bar to p90")
+ax2.set_title("B1: Parquet flush cost per batch (arrival ~335 feature rows/s at rate 500)")
+ax2.set_ylim(0, max(b[2] for b in bars) * 1.35); ax2.grid(alpha=.3, axis="y")
 fig2.tight_layout(); fig2.savefig("evidence/b1/flush_cost.png", dpi=150)
 open("evidence/b1/summary.txt", "w").write("\n".join(lines))
 print("\n".join(lines))
