@@ -1,0 +1,5 @@
+arrival: 400 raw msg/s = 333 feature rows/s
+budget per 25-row flush: 75 ms; measured median flush: 358 ms
+service rate: 70 feature rows/s
+predicted lag growth during replay: 316 msg/s
+measured lag growth (linear fit):   322 msg/s  (1.8% apart)
