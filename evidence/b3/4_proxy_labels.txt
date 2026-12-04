@@ -1,0 +1,4 @@
+proxy labels: horizon 20 rows, tau = 90th pct = 5.532e-05; rows 633, positives 65
+PR-AUC reference: 0.1217
+PR-AUC current: 0.1222
+note: few positives, so this is weak evidence; it does not replace matured labels

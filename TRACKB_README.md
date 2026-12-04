@@ -26,6 +26,7 @@ This repository is the course-supplied Track B starter kit plus our changes for 
 | `scripts/b1_predict.py` | B1: predicts lag growth from flush timing (266 msg/s) and compares it with the measured slope (274 msg/s) |
 | `scripts/b3_compare.py` | B3: explicit column-by-column reference vs. current comparison |
 | `scripts/b3_score_impact.py` | B3: scores reference and current files with the deployed model (3 of 653 spike alerts lost; dividing spread by 4 restores every score) |
+| `scripts/b3_proxy_labels.py` | B3: proxy accuracy check using the starter kit's future-volatility label rule (PR-AUC 0.1217 reference vs 0.1222 current; 65 positives, weak evidence) |
 | `.gitignore` | Excludes `.env`, generated data and model artifacts |
 
 ## Reproduce
@@ -68,6 +69,7 @@ curl -s -w ' HTTP %{http_code}\n' localhost:8000/ready              # 200
 python monitoring/drift_report.py --reference data/challenges/b3_reference_features.csv --current data/challenges/b3_current_features.csv
 python scripts/b3_compare.py data/challenges/b3_reference_features.csv data/challenges/b3_current_features.csv
 python scripts/b3_score_impact.py
+python scripts/b3_proxy_labels.py
 ```
 
 ## Evidence
@@ -77,7 +79,7 @@ python scripts/b3_score_impact.py
 | `evidence/b1/<run>/` | `run_info.txt` (rate, history, git hash, machine), `lag.csv` and `lag_raw.txt` (every `kafka-consumer-groups` output), `featurizer_metrics.csv` (per-flush timing), logs |
 | `evidence/b1/` | `summary.txt`, `lag_over_time.png`, `flush_cost.png`, `prediction_check.txt` |
 | `evidence/b2/` | `0_baseline_*`, `1_broken_*` (ps, health, score, logs, env, mount listing), `2_after_restart_score.txt`, `3_hardened_broken_*`, `4_fixed_*` |
-| `evidence/b3/` | `drift_report.html`, `1_drift_report_stdout.txt`, `2_column_compare.txt`, `3_score_impact.txt` |
+| `evidence/b3/` | `drift_report.html`, `1_drift_report_stdout.txt`, `2_column_compare.txt`, `3_score_impact.txt`, `4_proxy_labels.txt` |
 
 ## Notes and limitations
 
