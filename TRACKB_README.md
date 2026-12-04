@@ -78,12 +78,13 @@ python scripts/b3_proxy_labels.py
 | --- | --- |
 | `evidence/b1/<run>/` | `run_info.txt` (rate, history, git hash, machine), `lag.csv` and `lag_raw.txt` (every `kafka-consumer-groups` output), `featurizer_metrics.csv` (per-flush timing), logs |
 | `evidence/b1/` | `summary.txt`, `lag_over_time.png`, `flush_cost.png`, `prediction_check.txt` |
+| `evidence/b1/m1_rerun/` | B1 before/after rerun on a second machine (Apple M1), with its own summary, plots, prediction check and an M1 vs M4 table |
 | `evidence/b2/` | `0_baseline_*`, `1_broken_*` (ps, health, score, logs, env, mount listing), `2_after_restart_score.txt`, `3_hardened_broken_*`, `4_fixed_*` |
 | `evidence/b3/` | `drift_report.html`, `1_drift_report_stdout.txt`, `2_column_compare.txt`, `3_score_impact.txt`, `4_proxy_labels.txt` |
 
 ## Notes and limitations
 
-- All runs were on one Apple M4 MacBook Air; absolute thresholds will differ on other machines.
+- The main runs were on one Apple M4 MacBook Air; absolute thresholds will differ on other machines. A B1 rerun on an Apple M1 (`evidence/b1/m1_rerun/`) shows the same pattern: flush 358 ms → 1.7 ms, peak lag 12,918 → 2,011, and lag growth predicted within 2%.
 - Kafka's default 5 s offset auto-commit makes `kafka-consumer-groups` report lag in steps; we judge the trend across many samples.
 - The 1M-row starting history for B1 is our modelled operating condition (a deployed featurizer already has history); empty-start runs are included for transparency.
 - Append-only persistence produces many small files; a scheduled compaction job is recommended but not implemented.

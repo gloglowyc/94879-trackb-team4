@@ -1,0 +1,11 @@
+label=redo_before
+parquet_mode=rewrite
+rate=500
+history_rows=1000000
+workload=data/challenges/b1_long_ticks.jsonl (15640 raw messages)
+date=Fri Dec  4 11:54:59 EST 2026
+git=9bebd20
+python=Python 3.12.14
+machine=arm64 Apple M1
+replay_start=1796403304.449
+replay_end=1796403343.587

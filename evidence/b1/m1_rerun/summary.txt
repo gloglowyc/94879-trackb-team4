@@ -1,0 +1,23 @@
+== before_hist1m  (rewrite, rate 500, history 1,000,000 rows; data/challenges/b1_long_ticks.jsonl (15640 raw messages))
+   replay duration (arrival)            :     39.1 s  -> arrival 400 raw msg/s
+   peak LAG                             :    12918 msgs
+   LAG at end of replay (last sample)   :    12024 msgs
+   time to drain after replay ended     :    156.7 s
+   total time until LAG=0               :    199.3 s
+   feature rows produced                :    13050
+   featurizer: flush total 191.6s | compute 0.1s | produce 0.1s | poll 5.3s
+   flush share of featurizer wall time  :     97.1 %
+   flush ms first 10 / last 10 flushes  : 406.8 / 380.1
+   featurizer CPU% (median of samples)  : 96.8
+
+== after_hist1m  (parts, rate 500, history 1,000,000 rows; data/challenges/b1_long_ticks.jsonl (15640 raw messages))
+   replay duration (arrival)            :     38.9 s  -> arrival 402 raw msg/s
+   peak LAG                             :     2011 msgs
+   LAG at end of replay (last sample)   :      911 msgs
+   time to drain after replay ended     :      2.2 s
+   total time until LAG=0               :     44.8 s
+   feature rows produced                :    13050
+   featurizer: flush total 1.1s | compute 0.4s | produce 0.2s | poll 40.7s
+   flush share of featurizer wall time  :      2.6 %
+   flush ms first 10 / last 10 flushes  : 4.9 / 1.9
+   featurizer CPU% (median of samples)  : 5.8

@@ -1,0 +1,265 @@
+===== 11:55:04 (unix 1796403304.475) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          -               0               -               rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:08 (unix 1796403308.059) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          -               1984            -               rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:12 (unix 1796403312.184) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          357             3671            3314            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:16 (unix 1796403316.380) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          747             5206            4459            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:20 (unix 1796403320.167) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          1135            6763            5628            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:23 (unix 1796403323.973) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          1135            8310            7175            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:27 (unix 1796403327.768) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          1525            9945            8420            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:31 (unix 1796403331.819) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          1944            11579           9635            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:35 (unix 1796403335.843) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          2365            13226           10861           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:39 (unix 1796403339.885) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          2722            14746           12024           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:43 (unix 1796403343.643) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          2722            15640           12918           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:47 (unix 1796403347.435) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          3144            15640           12496           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:51 (unix 1796403351.476) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          3530            15640           12110           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:55 (unix 1796403355.267) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          3952            15640           11688           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:55:59 (unix 1796403359.081) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          3952            15640           11688           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:02 (unix 1796403362.829) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          4367            15640           11273           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:06 (unix 1796403366.518) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          4792            15640           10848           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:10 (unix 1796403370.427) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          5237            15640           10403           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:14 (unix 1796403374.209) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          5237            15640           10403           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:18 (unix 1796403378.109) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          5630            15640           10010           rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:21 (unix 1796403381.804) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          6077            15640           9563            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:25 (unix 1796403385.596) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          6468            15640           9172            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:29 (unix 1796403389.493) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          6884            15640           8756            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:33 (unix 1796403393.709) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          6884            15640           8756            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:37 (unix 1796403397.385) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          7304            15640           8336            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:41 (unix 1796403401.174) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          7723            15640           7917            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:44 (unix 1796403404.828) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          8160            15640           7480            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:48 (unix 1796403408.729) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          8160            15640           7480            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:52 (unix 1796403412.457) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          8592            15640           7048            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:56 (unix 1796403416.183) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          9008            15640           6632            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:56:59 (unix 1796403419.909) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          9401            15640           6239            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:03 (unix 1796403423.667) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          9401            15640           6239            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:07 (unix 1796403427.457) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          9846            15640           5794            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:11 (unix 1796403431.380) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          10271           15640           5369            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:14 (unix 1796403434.974) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          10686           15640           4954            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:18 (unix 1796403438.628) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          10686           15640           4954            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:22 (unix 1796403442.213) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          11109           15640           4531            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:26 (unix 1796403446.070) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          11525           15640           4115            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:29 (unix 1796403449.887) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          11946           15640           3694            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:33 (unix 1796403453.556) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          11946           15640           3694            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:37 (unix 1796403457.200) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          12392           15640           3248            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:41 (unix 1796403461.341) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          12754           15640           2886            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:45 (unix 1796403465.213) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          13113           15640           2527            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:49 (unix 1796403469.197) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          13113           15640           2527            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:52 (unix 1796403472.995) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          13503           15640           2137            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:57:56 (unix 1796403476.804) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          13891           15640           1749            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:00 (unix 1796403480.706) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          14282           15640           1358            rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:04 (unix 1796403484.648) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          14670           15640           970             rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:08 (unix 1796403488.744) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          14670           15640           970             rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:12 (unix 1796403492.596) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          15060           15640           580             rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:16 (unix 1796403496.363) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          15477           15640           163             rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:20 (unix 1796403500.275) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          15640           15640           0               rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
+===== 11:58:23 (unix 1796403503.771) =====
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+featurizer_group ticks.raw       0          15640           15640           0               rdkafka-ba183a96-c633-4b20-911e-42df959391bd /172.18.0.1     rdkafka
+
